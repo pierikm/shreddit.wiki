@@ -8,7 +8,7 @@
 |    createdAt    | timestamp |        not null       |
 |    updatedAt    | timestamp |        not null       |
 
-#Posts
+# Posts
 |   column name   |  datatype |        details        |
 |:---------------:|:---------:|:---------------------:|
 |        id       |    int    | not null, primary key |
@@ -18,7 +18,7 @@
 |    createdAt    | timestamp |        not null       |
 |    updatedAt    | timestamp |        not null       |
 
-#Comments
+# Comments
 |   column name   |  datatype |        details        |
 |:---------------:|:---------:|:---------------------:|
 |        id       |    int    | not null, primary key |
@@ -29,7 +29,7 @@
 |    createdAt    | timestamp |        not null       |
 |    updatedAt    | timestamp |        not null       |
 
-#Votes
+# Votes
 |   column name   |  datatype |        details        |
 |:---------------:|:---------:|:---------------------:|
 |        id       |    int    | not null, primary key |
@@ -39,3 +39,5 @@
 |     content     |   text    |      not null         |
 |    createdAt    | timestamp |      not null         |
 |    updatedAt    | timestamp |      not null         |
+
+![Capture](https://user-images.githubusercontent.com/92738445/158272780-0bd105a8-c6d4-4324-8f8f-7887ee6bd344.PNG)
