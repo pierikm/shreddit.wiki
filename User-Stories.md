@@ -17,13 +17,13 @@ As a current user, logged-in user...
 * U: I want to be able to update the details of the posts I create if anything needs to be changed/fixed.
 * D: I want to be able to delete posts I've created if I no longer want to share it.
 
-# Upvotes/Downvotes (Posts)
+# Votes (Posts)
 As a current user, logged-in user...
 * C: I want to be able to upvote a post to show I like it, or downvote a post to show I disagree with it.
 * R: I want myself and others to see the total amount of upvotes and downvotes on a post to judge if the post is good.
 * D: I want to be able to delete my upvote (or downvote) so that I can change my rating If I learn something new.
 
-# Upvotes/Downvotes (Comments) BONUS
+# Votes (Comments) BONUS
 As a current user, logged-in user...
 * C: I want to be able to upvote a comment to show I like it, or downvote a comment to show I disagree with it.
 * R: I want myself and others to see the total amount of upvotes and downvotes on a comment to judge if the post is good.
