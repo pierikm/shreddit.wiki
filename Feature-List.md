@@ -2,14 +2,14 @@
 * User has ability to sign up.
 * User has the ability to Log In.
 
-# 1. Posts\
+# 1. Posts
 * Logged in user can...
   * create posts
   * view their posts and other users posts
   * edit their own posts
   * delete their own posts
 
-# 2. Posts\
+# 2. Comments
 * Logged in user can...
   * create comments on their posts and other users posts
   * view their comments and other users comments
