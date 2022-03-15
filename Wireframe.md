@@ -1,4 +1,4 @@
-# /
+# /posts
 ![image](https://user-images.githubusercontent.com/92738445/158276232-06a87cd2-73bd-4f03-8af6-28ce54734962.png)
 
 # /posts/:id
