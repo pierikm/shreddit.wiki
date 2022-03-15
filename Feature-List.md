@@ -11,7 +11,7 @@
 
 # 2. Comments
 * Logged in user can...
-  * create comments on their posts and other users posts
+  * create comments on their posts or comments and other users posts or comments
   * view their comments and other users comments
   * edit their own comments
   * delete their own comments
