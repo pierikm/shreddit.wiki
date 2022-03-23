@@ -12,10 +12,10 @@ As a current user, logged-in user...
 
 # Comments
 As a current user, logged-in user...
-* C: I want to be able to comment on posts, or other comments, so that I can share my shredding knowledge.
+* C: I want to be able to comment on posts so that I can share my shredding knowledge.
 * R: I want myself and others to see the comments I create and to be able to see the comments others create, on the '/posts/:id' page.
-* U: I want to be able to update the details of the posts I create if anything needs to be changed/fixed.
-* D: I want to be able to delete posts I've created if I no longer want to share it.
+* U: I want to be able to update the details of the comments I create if anything needs to be changed/fixed.
+* D: I want to be able to delete comments I've created if I no longer want to share it.
 
 # Votes (Posts)
 As a current user, logged-in user...
